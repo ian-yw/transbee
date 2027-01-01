@@ -8,6 +8,9 @@ import { FolderMenu } from './FolderMenu'
 import { LegalDialog, SiteInfo, type LegalDoc } from './Legal'
 import { AboutPanel, APP_VERSION, CONTACT, GitHubMark, GUIDE_ID, PrivacyDialog, REPO_URL } from './About'
 
+/** 약관·방침 변경 공지(약관 제3조, 방침 제10조: 시행일 7일 전부터 첫 화면). 시행하면 뺀다 */
+const NOTICE = '[공지] 이용약관·개인정보처리방침 변경 안내 (1월 8일 시행)'
+
 interface InstallEvent extends Event {
   prompt(): Promise<void>
 }
@@ -106,6 +109,12 @@ export function Home({ onFile, onOpen, downloadBytes }: { onFile: (f: File) => v
         )}
         <ThemeButton />
       </header>
+
+      <p className="notice">
+        <button type="button" className="link" onClick={() => setDoc('change')}>
+          {NOTICE}
+        </button>
+      </p>
 
       <main className="home">
         <div>

@@ -131,6 +131,7 @@ html { scroll-padding-top: var(--head-h, 200px); scroll-padding-bottom: 80px; }
 .promise b { color: var(--t); font-weight: 600; }
 .promise .lock { width: 28px; height: 28px; border-radius: 8px; background: var(--ok-fill); color: var(--ok); display: grid; place-items: center; }
 .home-page { min-height: 100dvh; display: flex; flex-direction: column; }
+.notice { max-width: 1040px; margin: 14px auto 0; padding: 0 24px; font-size: 13.5px; color: var(--t2); text-align: center; }
 /* 부가 정보 띠: 작업 영역(위)과 배경·선으로 나누고 글씨를 한 단계 작게 */
 .infozone { background: var(--box); border-top: 1px solid var(--rule); padding: 28px 0 36px; font-size: 12.5px; }
 .infozone-in { max-width: 1040px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: stretch; }
