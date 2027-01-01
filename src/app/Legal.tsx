@@ -1,16 +1,18 @@
 // 이용약관·개인정보처리방침(원문은 src/legal/*.md 하나 — 문서 기록과 화면이 같은 글), 사업자 정보·고객지원.
 import terms from '../legal/이용약관.md?raw'
 import privacy from '../legal/개인정보처리방침.md?raw'
+import change from '../legal/변경안내.md?raw'
 import { Dialog } from '../editor/Dialogs'
 
 export const KAKAO_URL = 'http://pf.kakao.com/_xcYpcn/chat'
 export const SUPPORT_EMAIL = 'beevelop@gmail.com'
 export const SUPPORT_PHONE = '070-4591-1369'
 
-export type LegalDoc = 'terms' | 'privacy'
+export type LegalDoc = 'terms' | 'privacy' | 'change'
 const DOCS: Record<LegalDoc, { title: string; md: string }> = {
   terms: { title: '이용약관', md: terms },
   privacy: { title: '개인정보처리방침', md: privacy },
+  change: { title: '이용약관·개인정보처리방침 변경 안내', md: change },
 }
 
 /** 약관 글(# 제목, ## 조, - 목록, 빈 줄로 나눈 문단)만 그리는 작은 변환 */
